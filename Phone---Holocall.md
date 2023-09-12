@@ -1,0 +1,34 @@
+## Simple search thru sources
+
+- `HubMenuItems`
+- `questPhoneStatus`
+- `GetPhoneManager` -> `questPhoneManager`
+- `JournalPhoneMessage`
+- `UsePhoneRequest extends ScriptableSystemRequest`
+- `PickupPhoneRequest` ...
+- `StartEndPhoneCallEvent extends Event`
+- `UI_ComDeviceDef extends BlackboardDefinition`
+- `GameplayRoleComponent extends ScriptableComponent`
+- `PlayerPhone extends ScriptableComponent`
+- ```swift
+  GameInstance.GetScriptableSystemsContainer(this.m_Player.GetGame()).Get(n"PhoneSystem").QueueRequest(new UsePhoneRequest());
+  let phoneBlackboard: wref<IBlackboard> = blackboardSystem.Get(GetAllBlackboardDefs().UI_ComDevice);
+  ```
+- `UiPhoneContextDecisions extends InputContextTransitionDecisions`
+
+And also:
+```swift
+PhoneOffDecisions extends ComDeviceTransition
+PhoneOffEvents extends ComDeviceTransition
+PhoneOnDecisions extends ComDeviceTransition
+PhoneOnEvents extends ComDeviceTransition
+```
+
+Test difference between `PlayVoiceOver` et `Play`.
+
+At first glance it seems `PlayVoiceOver` is mostly used with reactions (fear, etc)
+or environmental SFX (melee deflection, turret, stealth, climb, landing, etc).
+
+## Related mods
+[Corrupt NCPD](https://www.nexusmods.com/cyberpunk2077/mods/4510)
+[Missing Persons - Fixer's Hidden Gems](https://www.nexusmods.com/cyberpunk2077/mods/5058)
