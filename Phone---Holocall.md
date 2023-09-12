@@ -30,5 +30,25 @@ At first glance it seems `PlayVoiceOver` is mostly used with reactions (fear, et
 or environmental SFX (melee deflection, turret, stealth, climb, landing, etc).
 
 ## Related mods
-[Corrupt NCPD](https://www.nexusmods.com/cyberpunk2077/mods/4510)
-[Missing Persons - Fixer's Hidden Gems](https://www.nexusmods.com/cyberpunk2077/mods/5058)
+- [Corrupt NCPD](https://www.nexusmods.com/cyberpunk2077/mods/4510)
+- [Missing Persons - Fixer's Hidden Gems](https://www.nexusmods.com/cyberpunk2077/mods/5058)
+
+## Additional notes
+
+### PlaySound
+
+`AISubActionPlaySound_Record`
+
+`ApplyStatusEffectEvent`
+
+also "rumble.local." + presetName (e.g. weapon "rumble.local.heavy_pulse")
++ `PlaySFXEffector`
++ buttons
++ arcadeMachine
++ glitching (devices)
++ `audioEvent` in `tvGameController`
++ ui zoom level
++ Item
++ MapPin
+
+it's closely tied to `SoundPlayEvent`.
