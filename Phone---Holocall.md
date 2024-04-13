@@ -52,3 +52,11 @@ also "rumble.local." + presetName (e.g. weapon "rumble.local.heavy_pulse")
 + MapPin
 
 it's closely tied to `SoundPlayEvent`.
+
+# 2.12a
+
+## additional search
+
+```swift
+this.m_PsmBlackboard.GetInt(GetAllBlackboardDefs().PlayerStateMachine.Swimming) == 2 && !GameInstance.GetStatsSystem(this.GetGameInstance()).GetStatBoolValue(Cast<StatsObjectID>(localPlayer.GetEntityID()), gamedataStatType.CanUsePhoneUnderWater)
+```
